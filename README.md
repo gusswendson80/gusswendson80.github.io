@@ -6,20 +6,20 @@ This is basically a **brain dump from the last four years**: my experiences, tho
 
 This is actually the **second time I've done this**. My original GitHub account, **[@gusswendson](https://<scrubbed-url-domain>/gusswendson)**, was cut off after my account was compromised. I'm rebuilding the archive here so the journey can continue in one place. I wonder if @github could help me recover @gusswendson.
 
-👉 **[Start here and follow my journey](https://gusswendson80.github.io/pchn.vic.gov.au/start%20here.pdf)**
+👉 **[Start here and follow my journey](https://gusswendson80.github.io/phcn.vic.gov.au/start%20here.pdf)**
 
 Don't treat this as a polished final account. It's an evolving archive of what I've collected, remembered, questioned and researched over the last four years.
 
 ## 🧭 Explore the Brain Dump
 
-- 📖 **[Start Here](https://gusswendson80.github.io/pchn.vic.gov.au/start%20here.pdf)**
-- 📚 **[Documentation](https://gusswendson80.github.io/pchn.vic.gov.au/Documentation/)**
-- 📱 **[Devices](https://gusswendson80.github.io/pchn.vic.gov.au/Devices/)**
-- 📸 **[Photos](https://gusswendson80.github.io/pchn.vic.gov.au/Photos/)**
-- 🎙️ **[Recordings](https://gusswendson80.github.io/pchn.vic.gov.au/Recordings/)**
-- ⚖️ **[Human Rights](https://gusswendson80.github.io/pchn.vic.gov.au/humanrights.md)**
-- 👀 **[Application](https://gusswendson80.github.io/pchn.vic.gov.au/Application/)**
-- 💀 **[Torture](https://gusswendson80.github.io/pchn.vic.gov.au/Torture/)**
+- 📖 **[Start Here](https://gusswendson80.github.io/phcn.vic.gov.au/start%20here.pdf)**
+- 📚 **[Documentation](https://gusswendson80.github.io/phcn.vic.gov.au/Documentation/)**
+- 📱 **[Devices](https://gusswendson80.github.io/phcn.vic.gov.au/Devices/)**
+- 📸 **[Photos](https://gusswendson80.github.io/phcn.vic.gov.au/Photos/)**
+- 🎙️ **[Recordings](https://gusswendson80.github.io/phcn.vic.gov.au/Recordings/)**
+- ⚖️ **[Human Rights](https://gusswendson80.github.io/phcn.vic.gov.au/humanrights.md)**
+- 👀 **[Application](https://gusswendson80.github.io/phcn.vic.gov.au/Application/)**
+- 💀 **[Torture](https://gusswendson80.github.io/phcn.vic.gov.au/Torture/)**
 
 ---
 
