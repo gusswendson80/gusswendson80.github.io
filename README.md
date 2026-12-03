@@ -1,6 +1,4 @@
-<meta name="google-site-verification" content="Btg1cEsyJgJzLBBm8rIA26d6ahlmvlTFSiR_-fl0L_4" />
-# [Start Here 👋](https://gusswendson80.github.io/phcn.vic.gov.au/start%20here.pdf)
-
+#Welcome
 ## A Brain Dump From the Last 3.5 Years of dealing with Frankston Hospital aka [Peninsula Health](https://www.peninsulahealth.org.au/health-professionals/specialist-services-clinics-referrals/specialist-directory/), aka Bayside Care Peninsula and their shit-fuckery... with order after order, ive continuously been on an order since feb 2024. this smells fishy.🧠 I don't rate the 3 surgeries I had with out consent, thanks penhealth. All Ive got to show for it is a cranioplasty and a botched one at that.
 
 This is basically a **brain dump from the last four years**: my experiences, thoughts, research, documents, photos, recordings and everything else I've collected along the way.
