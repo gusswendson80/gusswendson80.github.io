@@ -23,6 +23,5 @@ Don't treat this as a polished final account. It's an evolving archive of what I
 
 > **Start wherever you want. Follow the rabbit holes. Look through the material. Make up your own mind.**
 
-### A quick note
 
-This repository is a personal brain dump and archive. It contains my experiences, recollections, research and interpretations alongside source material. Claims or disputed events described here represent my perspective.
+
